@@ -55,6 +55,14 @@
     "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.8\",\"at\":\"2026-12-29\",\"ch\":\"stable\",\"notes\":[\"AIが編集している間も、いつもどおり触れるようにしました。選ぶ・動かす・文字を打つ・再生する・別のコンポを開く、が全部できます。あなたがつかんで動かしている間は、AIが待ちます\",\"AIの作業を「一時停止」「再開」「中断」できるようにしました（右下の札と、AIパネル）\",\"「AIの変更を元に戻す」で、AIが変えた所だけを戻せます。同時にあなたが変えた所は残ります\",\"AIの作業中は、AIが画面・選択・再生を勝手に切り替えないようにしました\",\"終わらないスクリプトをAIが動かした時も、中断で止められるようにしました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"YcENMZD0aXEQy226wHJCMNLE9RJ2UadSOWMn5xTIdveekywCeAVr7iAvpA736vOdm+ih9rYt0zUdIjdviK/xBA==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.8.asar\",\"size\":26940233,\"sha\":\"12e7576d00bbc512155b62b103f6ce4f153641f6de7487f12eb804c729536507\",\"z\":\"br\",\"zsize\":9890420,\"off\":12346230}]}",
     "s": "xSuHhgUDJoICcj2Zj3VIp7gbA6hMF6jY5fsNFx4dOwJVpEQT4kKbfEXczq3j2eBHfQDJEapuwRUACOXSvZdoCQ=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.10.frxu",
+   "ref": "update-1.2.10",
+   "h": {
+    "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.10\",\"at\":\"2026-12-29\",\"ch\":\"stable\",\"notes\":[\"ライセンスの画面で、サーバーにつながらない時に、発行した人のサーバーの住所と番号（ポート）が見えないようにしました。だめだったわけは、これまでどおり出ます\",\"ログにも、発行した人のサーバーの住所と番号を残さないようにしました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"yUg2+A5gNhpPHQSw+oIglNsJ4g54/O9m2QGJpfwloPEcBtUjlzhSIeLGv+HjoEWMVb8+U7JJohCYuWtsFMwIAA==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.10.asar\",\"size\":26940797,\"sha\":\"3c8cd87c0a9cca1c490c9d13c071969e809f9feb130f75f05a6fa036b48f54c7\",\"z\":\"br\",\"zsize\":9887839,\"off\":12346230}]}",
+    "s": "25D6Oc48vr9aRAyqcfwHMvaEggLXLOLjE0E1gJ3OuhYPR5AOs3BZ9R1zhknr+6mXSvf+KcPWa2TfGJsDDUG0BQ=="
+   }
   }
  ]
 }
