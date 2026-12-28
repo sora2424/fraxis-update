@@ -47,6 +47,14 @@
     "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.7\",\"at\":\"2026-12-29\",\"ch\":\"stable\",\"notes\":[\"ProRes・HEVC などの書き出しで、書き終わったコマが最後までメモリに残り、長い動画ほどメモリが足りなくなっていたのを直しました。長さに関係なく、使う量がほぼ一定になります\",\"省メモリを足しました。メモリが16GBまでのPCでは自動で働き、プレビューに使う量を控えます。書き出しの間は、使わないプレビューの記憶を先に空けます（環境設定 > プレビュー で変えられます）\",\"4Kの書き出しで、毎コマ使う入れ物を使い回すようにしました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"O+pIolPooCi5ZeASC0BKU34yctk8G6atJNT6jQh5kpHHB292kYNwYgmelfYWW3U2570z+g/Ka1Gw4uLm4arYDA==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.7.asar\",\"size\":26926510,\"sha\":\"cefcfbb4c06307e243ced3336897a2339a72a67701c7f5744b3c08a1e7a94a7c\",\"z\":\"br\",\"zsize\":9879673,\"off\":12346230}]}",
     "s": "7QZaDZwef+DjYLhJqlnmBUgkHq3I827zv2kSkBZzxMxhhXP1a2BdTCZv7PHVt9hahHyUp6xKuOyM/X5er0REBQ=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.8.frxu",
+   "ref": "update-1.2.8",
+   "h": {
+    "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.8\",\"at\":\"2026-12-29\",\"ch\":\"stable\",\"notes\":[\"AIが編集している間も、いつもどおり触れるようにしました。選ぶ・動かす・文字を打つ・再生する・別のコンポを開く、が全部できます。あなたがつかんで動かしている間は、AIが待ちます\",\"AIの作業を「一時停止」「再開」「中断」できるようにしました（右下の札と、AIパネル）\",\"「AIの変更を元に戻す」で、AIが変えた所だけを戻せます。同時にあなたが変えた所は残ります\",\"AIの作業中は、AIが画面・選択・再生を勝手に切り替えないようにしました\",\"終わらないスクリプトをAIが動かした時も、中断で止められるようにしました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"YcENMZD0aXEQy226wHJCMNLE9RJ2UadSOWMn5xTIdveekywCeAVr7iAvpA736vOdm+ih9rYt0zUdIjdviK/xBA==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.8.asar\",\"size\":26940233,\"sha\":\"12e7576d00bbc512155b62b103f6ce4f153641f6de7487f12eb804c729536507\",\"z\":\"br\",\"zsize\":9890420,\"off\":12346230}]}",
+    "s": "xSuHhgUDJoICcj2Zj3VIp7gbA6hMF6jY5fsNFx4dOwJVpEQT4kKbfEXczq3j2eBHfQDJEapuwRUACOXSvZdoCQ=="
+   }
   }
  ]
 }
