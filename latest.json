@@ -39,6 +39,14 @@
     "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.6\",\"at\":\"2026-12-29\",\"ch\":\"stable\",\"notes\":[\"メモリの空きが足りない時に「The first argument must be of type string … Received null」と出て、書き出しや保存が止まることがあったのを直しました。大きい絵は小さく分けて渡し、足りない時はプレビューの記憶を手放して続けます\",\"それでも足りない時は、「メモリが足りません」と、どうすればよいかを日本語で出すようにしました\",\"メモリが足りない時に、素材が壊れていると間違えて扱うことがあったのを直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"5sc41cbT/MUQhqADzI1b3YCLmQVOFDxRmnTZbJkqkdFdY1/vuJ0X4XFOqnMGjqzBHXGysUFh00IvsoBuiQn9Bg==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.6.asar\",\"size\":26923878,\"sha\":\"41e8991c7a3d0e70d3fca75c11546fb7fc4e2f5152d07d72ce08353a6b331f16\",\"z\":\"br\",\"zsize\":9869028,\"off\":12346230}]}",
     "s": "6YCLzMkYsOXjEYmlHga0FasYkrxfO6xXKgbBxCbZPwySKXhLDn5E4TL1Gwnsix79acgStRTTVIYOel/9G4uJBw=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.7.frxu",
+   "ref": "update-1.2.7",
+   "h": {
+    "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.7\",\"at\":\"2026-12-29\",\"ch\":\"stable\",\"notes\":[\"ProRes・HEVC などの書き出しで、書き終わったコマが最後までメモリに残り、長い動画ほどメモリが足りなくなっていたのを直しました。長さに関係なく、使う量がほぼ一定になります\",\"省メモリを足しました。メモリが16GBまでのPCでは自動で働き、プレビューに使う量を控えます。書き出しの間は、使わないプレビューの記憶を先に空けます（環境設定 > プレビュー で変えられます）\",\"4Kの書き出しで、毎コマ使う入れ物を使い回すようにしました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"O+pIolPooCi5ZeASC0BKU34yctk8G6atJNT6jQh5kpHHB292kYNwYgmelfYWW3U2570z+g/Ka1Gw4uLm4arYDA==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.7.asar\",\"size\":26926510,\"sha\":\"cefcfbb4c06307e243ced3336897a2339a72a67701c7f5744b3c08a1e7a94a7c\",\"z\":\"br\",\"zsize\":9879673,\"off\":12346230}]}",
+    "s": "7QZaDZwef+DjYLhJqlnmBUgkHq3I827zv2kSkBZzxMxhhXP1a2BdTCZv7PHVt9hahHyUp6xKuOyM/X5er0REBQ=="
+   }
   }
  ]
 }
