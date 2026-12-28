@@ -1,16 +1,16 @@
 {
  "list": [
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.6\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8442880,\"sha\":\"16242621bfd44d09345fb093cf8d84dd8d76084be76d964986885f1a8f3aa5f2\"}",
-   "s": "+Qk4iztgkAmnnD7zYHn8LRXpwwdvke6AhKgfo4f665U6dkxJRRcnNJVFsvFPPV5LvuY9wvaMBiaUORav9YeWBQ=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.7\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8442880,\"sha\":\"40f17158839baa351a57ce70829bb21ffd9dc5cd860de12e2a4986b66daa8d05\"}",
+   "s": "NE6+0inCBUm09O0A3gBzRSVx3F2t2cXhBTy9aPVI7AfqZNe7GcdVyh08R7htct/m7Zu8MrDHk7467xc7hZt1Dw=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.6\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8175776,\"sha\":\"c9cae7d262be821e364956ad601473d282fc250aaf71f8f3d98343ee058dbb61\"}",
-   "s": "XZWwoR4648m/HOcVdrYDk+LK1LUpGpsPMgwQ8/FRJnyGeLhWGoZwj8+HG58Kmx+4fZuJ+SKCikJrjqFCtY8vBA=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.7\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8175776,\"sha\":\"4450aac43d3b766f6a624e3b4e5db2dd9310cef8ac05574f127ee1206ac36ac1\"}",
+   "s": "zuKKoPJbSdLZURC35VRNOYu7ij4u/7Ln0eqOtUQsCNsteoFdI9KyW8gmpVkeF61ZjkoDTFqX432GPv724kf3AQ=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.6\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7602336,\"sha\":\"2e1bdb5ea5d223ccde79d9496ca72bb8b8c8ee6e85fc1b97255f146dd5371179\"}",
-   "s": "WVWY9otDJM4n8r8OHBBUnMq33VqwQiwOX2FdsUlTseNmvk5h+GQ4DNgcIAYOAu8kCd86D3DcYFzLADFxM7fzDA=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.7\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7602336,\"sha\":\"139951f9f8e259fb694f21a904533747c82e5167fc2edc74b806ce88452ee7fa\"}",
+   "s": "XtgaqkItGp2WTD29z2PnmfuTMU8USU8c/A3nmgs1KyDTQWRXvRavW9bx+iHLvnIZp3cNgcvPPQzIZ2mUjCfZDg=="
   }
  ]
 }
