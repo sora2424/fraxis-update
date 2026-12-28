@@ -15,6 +15,14 @@
     "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.3\",\"at\":\"2026-12-28\",\"ch\":\"stable\",\"notes\":[\"GitHubから受け取った更新が「FRAXIS を入れたフォルダーに書き込めません」と出て入らない不具合を直しました\",\"同じ理由で、追加の書体の受け取りが止まる不具合を直しました\",\"中継アプリの接続コードに、ほかのPCから使えない仮想の住所（WSL・Dockerなど）が入らないようにしました\",\"ライセンス管理と中継アプリのバージョンを、FRAXIS本体と同じ番号にそろえました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"iQi1eubpOtMPvOPMkqAqdtan5lmjNIIRYWv9iYxhSXBEG0EuBg+4THmgikUtxcoph39sDguaU81hY4Ux1QbgBg==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.3.asar\",\"size\":26366995,\"sha\":\"335861013cfd7617ff024eb48f5304877d91970c780f273ebf5556a9043f6acd\",\"z\":\"br\",\"zsize\":9679080,\"off\":12346230}]}",
     "s": "XyzduDCvUowuAr7Nnlt2iNZQ6gAKOriZ+n0pUi+fdawJB3Nfyvv1c+Ann2WrUOKBCxj4dP8IVfAr+4jErX9jAQ=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.4.frxu",
+   "ref": "update-1.2.4",
+   "h": {
+    "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.4\",\"at\":\"2026-12-28\",\"ch\":\"stable\",\"notes\":[\"AviUtl の作品で、目標レイヤーにカメラ自身を指定していると、カメラの向きが壊れてシーンが崩れていたのを直しました。前の版で読み込んだ作品も、開き直すだけで直ります\",\"カメラの「AviUtlのカメラ制御」を、タイムラインの fx の印でオン／オフできるようにしました。オフにすると、AEと同じように正面を向きます。選んで Delete で消すこともできます\",\"目標レイヤーを -1 にすると、正面を向いたまま動きます\",\"「AviUtl」メニューに、すべてのカメラの「AviUtlのカメラ制御」をまとめてオフ・消去する命令を足しました\",\"AIが作業している間、いま何をしているか・何件目か・経過時間を画面の右下に出すようにしました。「止める」で途中で止められます（Claude Code などから動かしている時も同じです）\",\"AIに書き出しの様子を聞くと、いつも 0% と返っていたのを直しました\",\"エフェクト「回転」の回転半径をスクリプトで変えると、シェーダーのエラーになるのを直しました\",\"起動のたびに「前回の続きの記録を読めません」と出ていたのを直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"lGMguhKYOuO1RDAwF29FlbWvPr8DrGQ1nA3QcH4k8AnX8QXSMaWV6u6NdJhcDAVYNzZRpMfGW8EkkMtjw9pNBw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.4.asar\",\"size\":26377851,\"sha\":\"b722364282b68472819228909e5542c95eac50bd85febf47479f755db379d407\",\"z\":\"br\",\"zsize\":9684124,\"off\":12346230}]}",
+    "s": "gcyuj7Jc9NcTk3tJYBibg1MtlShBVCTGXCux+TlIYF9R6Pe4NQGhoJabrMso1iAQKjzVO/9sw+5SBYLF6t//Dg=="
+   }
   }
  ]
 }
