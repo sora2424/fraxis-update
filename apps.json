@@ -1,16 +1,16 @@
 {
  "list": [
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.18\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8476160,\"sha\":\"91b705dd55af7c55b7bb6a69bb3622ac0513018bf6954a86cfad8a81b0bfeb3b\"}",
-   "s": "W7ohrENH4WbqA5tqzSAAkED3S4Ky8jFnapJPgw4a+fzXR7yTuFwwsoUwnTd3IoYkbaCjSdm2Hsf/Pkvw9biTDQ=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.19\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8476160,\"sha\":\"d7160acb5ceaea4385a9314d0f3d8a63a71720ce7066dee2995403bbf929d32c\"}",
+   "s": "nxDlFnewuv8LnO3CPM9ZWMz76ygxw3EZbyWi5OzoRF26SZTqKaULBQbDe8TYQ0s+OLg0ECtANiqwy7SssvxLAg=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.18\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8216736,\"sha\":\"c2a494a1700c21cf30937bc6a954c7242b80f59759d6387ab8c8a1a1e05a3933\"}",
-   "s": "tF/IDdt7FK3OobsJGGzpAjHqw/j3Bizspr+WcVSYVO8nZiYxgimA9A/fsSIFIfYaoPNhl+CrFjtopBSYo//LDA=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.19\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8216736,\"sha\":\"a4b3ac883bf23e5ab379ad9cad5905dee273ac06fa6b1eb6a54fa2b1dffa244a\"}",
+   "s": "S2MMemUxDBD4HhBKceLkARZOyP/M1KNiluVgros2PTPjDlksuk/YTcjZS+iOpuje/ofFwQ41plIcoSqhbJ70Ag=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.18\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"7656b3408524b62d9c74f05003b24117f5c442b01204eaec63b9bd3f54fc56e4\"}",
-   "s": "4+c9iJj6sGgu1J1MG3ScYmTVCpntj4I/PlYBZwGDhPNG1i6hh74O+xJgLETo3GqsOfwlFVbOd6RDdRJXgn7OCQ=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.19\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"4486e7ae6b0f5c840db84ebb7eed4a4b345361f24cebfad8093442445fd011a8\"}",
+   "s": "U+im5uMQhOeXJyrGpf5EV6QR78J2MCZVbx8HlVBOFzOMqpZr9tGTgZaTaRICtrzdQ2o/26uZmCby9m89l+eNDg=="
   }
  ]
 }
