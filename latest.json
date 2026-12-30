@@ -103,6 +103,14 @@
     "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.16\",\"at\":\"2026-12-30\",\"ch\":\"stable\",\"notes\":[\"見本フォルダを足しました。AIに動画を作ってもらう時、ここの動きを参考にします。保存先は最初に選べます\",\"文字の登場や場面のつなぎなど、動きの部品を123個用意しました。AIが組み合わせて使います（約21MB、受け取るのは1回だけ）\",\"AviUtl・After Effects・Premiere Pro の過去の作品も、見本や自分の作風として使えます。読み込む前に、バックアップを取るように案内が出ます\",\"タイムラインの場面やレイヤーを右クリックして、そこだけの見本を選べます\",\"AIが裏で動いている間、画面の左下に、いましている事と時間が出るようにしました。返事が長く来ない時は黄色、止まった時は赤になります\",\"AIの残りの表示を小さくしました。「送る」の左に5時間の残りが出て、押すと、週やほかのAIの残りも見られます。バーは緑・黄・赤で見分けられます\",\"英語で使っている時に、日本語のままだった文を訳しました\",\"個人設定プロファイルに、人物の切り抜きをどこで計算するかの設定が入っていなかったのを直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"INg1DsxVICEbfTvVOHidN+k4Ucy+DUwc1/kmUuT6yGKa4cGbHGMtj6b5CGU+rWKF9mgAmFyjI1jjWrh7KJrvAw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.16.asar\",\"size\":29472417,\"sha\":\"f7c739f12b1a64c659cca736bcb8a5b3791196875c67233b26860fc5b053153c\",\"z\":\"br\",\"zsize\":10788846,\"off\":12346230}]}",
     "s": "hPGIXWpkVVae+JJzwb8sb0V5tDf7qsxnP47d7/Sxvq5s9uz0/gToeR8j+7jvcUmX9U577xUI2RTd3DIgGe0bDw=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.17.frxu",
+   "ref": "update-1.2.17",
+   "h": {
+    "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.17\",\"at\":\"2026-12-30\",\"ch\":\"stable\",\"notes\":[\"動きの部品3個（2つの玉が回って1つに合わさる、1行の中で書体を混ぜる など）の動きを、なめらかにしました。自分で手を入れた部品は、そのまま残ります。\",\"ライセンスを承認された人が、Discord から最新のインストーラーを受け取れるようになりました。\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"w7Qg2zv8IzQU66u+sBJL68GINkV5Ogujcw5ttRZWTBxNG/hgJJJbQtlhf63rTluCnpuJkgTiKXwSmGuSRGqFBA==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.17.asar\",\"size\":29928250,\"sha\":\"285033229141dac2f7d7a9f31b9bf61f126616b38fed49375c09f2d6a2376fb3\",\"z\":\"br\",\"zsize\":11284879,\"off\":12346230}]}",
+    "s": "fQGSMyehGt+EG04fpXL7fSZYBnQNDljw7iHHBYls1DXNmk9h/6zcJdXsPw6WtZxCC0ohZtuAHcYg8ckSxuUpBg=="
+   }
   }
  ]
 }
