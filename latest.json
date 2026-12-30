@@ -15,6 +15,14 @@
     "m": "{\"fmt\":\"frxu2\",\"keys\":[{\"id\":\"ef5cf96c12133b80\",\"iv\":\"8bb8d9f16253e234edc38277\",\"tag\":\"2064a28b0c349f2924c3201ac57e2bc5\",\"k\":\"d2a2aaed3cdbf953e2444a7ea7759e148ed7331d4a56cea21eb5dc0e08c7b6b6\"}],\"v\":1,\"ver\":\"1.2.19\",\"at\":\"2026-12-31\",\"ch\":\"stable\",\"notes\":[\"全機能の説明書を、ヘルプから開けるようにしました。言葉で探せて、英語にも対応し、新しく増えた機能も自動で並びます\",\"「使い方を聞く」専用の欄を足しました。やりたいことを書くと答えが返ります。ここは答えるだけで、FRAXIS は操作しません。できた頼み文は、作業するAIの欄に渡したり、コピーしたりできます\",\"AIが作って入れたプラグインを、開発者に提案できるようにしました。自動では送らず、送る前に個人情報の点検が出ます\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"HJVDzS7jPXMKjE/SIyAcIc6wwRJgB6cn/85D6IGfcHfdKsLJWPUPzO4rVsZS6b00AO3er2V1y/EY3eQ69zy2Dg==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0,\"iv\":\"3c6e378edf2fe2fca19c37dd\",\"tag\":\"d9be4b29a0806553fcac822fc71bcf3d\"},{\"k\":\"c\",\"name\":\"1.2.19.asar\",\"size\":29219895,\"sha\":\"7757222125ee8b5af14cdb66d56724c9a7e626f4ead8d5b2b4b42bb753abade8\",\"z\":\"br\",\"zsize\":11009880,\"off\":12346230,\"iv\":\"fcba69eb8cd843a95f956067\",\"tag\":\"7bac184da35f4f56ddc71e004a7d09aa\"}]}",
     "s": "i29vzJ0Xvdh0JwpOL41FqUPaFy3lTMXxL06ekR38Y3WFfBF1jotu7B6JabMQf8ZoQi/qEFR/Yo06bAOWlcLZCw=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.20.frxu",
+   "ref": "update-1.2.20",
+   "h": {
+    "m": "{\"fmt\":\"frxu2\",\"keys\":[{\"id\":\"ef5cf96c12133b80\",\"iv\":\"e86df125a95c7a3413e8fc38\",\"tag\":\"0be72df08e6e0a723851963402702923\",\"k\":\"9479848d486d66ac625e925fd3cba90c70e29c8cca5948a43873ffcd8194371e\"}],\"v\":1,\"ver\":\"1.2.20\",\"at\":\"2026-12-31\",\"ch\":\"stable\",\"notes\":[\"「使い方を聞く」を、上のバーとホーム画面からすぐ開けるようにしました\",\"プルダウン（選ぶ欄）を押しただけで別の項目が選ばれたり、長押ししないと選べなかったりする不具合を直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"uXz+OUOAN8RVH3gpGUkRxioCp7JEbaJFBRGnDgVQffYuSGtTbPWcaWD+3mVP9YW60w6FUWQfX7B+PgE4WiIHBw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0,\"iv\":\"7735fe73048959d8102166d9\",\"tag\":\"e39eb448da4dcc70549bdd43c1054196\"},{\"k\":\"c\",\"name\":\"1.2.20.asar\",\"size\":29222711,\"sha\":\"7b98d3b5b30f9947801c53d87e353dc82241bf4a6dff4322a3b689cc953d6ef1\",\"z\":\"br\",\"zsize\":11011976,\"off\":12346230,\"iv\":\"91b686ec9bdf1cdcbc620415\",\"tag\":\"3d840174f1a682c023f26efcdfe6304b\"}]}",
+    "s": "LTcl3Zg1Pb0C0YxVyl7NUdcEz84cF4wNKhirqyEsqk/LgfivZphO51JXV7JEDMI4PVlAdOwEQltmvt1cJN63CA=="
+   }
   }
  ]
 }
