@@ -23,6 +23,14 @@
     "m": "{\"fmt\":\"frxu2\",\"keys\":[{\"id\":\"ef5cf96c12133b80\",\"iv\":\"e86df125a95c7a3413e8fc38\",\"tag\":\"0be72df08e6e0a723851963402702923\",\"k\":\"9479848d486d66ac625e925fd3cba90c70e29c8cca5948a43873ffcd8194371e\"}],\"v\":1,\"ver\":\"1.2.20\",\"at\":\"2026-12-31\",\"ch\":\"stable\",\"notes\":[\"「使い方を聞く」を、上のバーとホーム画面からすぐ開けるようにしました\",\"プルダウン（選ぶ欄）を押しただけで別の項目が選ばれたり、長押ししないと選べなかったりする不具合を直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"uXz+OUOAN8RVH3gpGUkRxioCp7JEbaJFBRGnDgVQffYuSGtTbPWcaWD+3mVP9YW60w6FUWQfX7B+PgE4WiIHBw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0,\"iv\":\"7735fe73048959d8102166d9\",\"tag\":\"e39eb448da4dcc70549bdd43c1054196\"},{\"k\":\"c\",\"name\":\"1.2.20.asar\",\"size\":29222711,\"sha\":\"7b98d3b5b30f9947801c53d87e353dc82241bf4a6dff4322a3b689cc953d6ef1\",\"z\":\"br\",\"zsize\":11011976,\"off\":12346230,\"iv\":\"91b686ec9bdf1cdcbc620415\",\"tag\":\"3d840174f1a682c023f26efcdfe6304b\"}]}",
     "s": "LTcl3Zg1Pb0C0YxVyl7NUdcEz84cF4wNKhirqyEsqk/LgfivZphO51JXV7JEDMI4PVlAdOwEQltmvt1cJN63CA=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.21.frxu",
+   "ref": "update-1.2.21",
+   "h": {
+    "m": "{\"fmt\":\"frxu2\",\"keys\":[{\"id\":\"ef5cf96c12133b80\",\"iv\":\"ea949f284bfa8c6cf6a6895d\",\"tag\":\"bd89ce350a543956e20610d978669635\",\"k\":\"47be37ca432bffa6ca294ae230fd9c42a5ffb3b4ea1769ce6cd6c3d0ebf54724\"}],\"v\":1,\"ver\":\"1.2.21\",\"at\":\"2026-12-31\",\"ch\":\"stable\",\"notes\":[\"画面が落ちた時、直前の状態で自動で開き直すようにしました\",\"大きい作品で長く作業すると落ちることがあるのを直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"wJHLZDYWthCjiyRhKAY9fsF3OHbG6Yr8duJ/BJ9dHoEbJZ5Lxuq0i7renugK6KjNR7S8+GRWImIOitahj7CxAw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0,\"iv\":\"ef1bd5ff79250e744a5328b9\",\"tag\":\"9e0b9d01f915f6f1a5fdac56b36074fc\"},{\"k\":\"c\",\"name\":\"1.2.21.asar\",\"size\":29226510,\"sha\":\"a219746a7bda044c8d5e17e639834f278303fff260ee4a82615bb34f377c0931\",\"z\":\"br\",\"zsize\":11007727,\"off\":12346230,\"iv\":\"0419825a182c66795b8cf0d8\",\"tag\":\"8f90a8a67ec87c0c812bbc2b8cdc260b\"}]}",
+    "s": "Qw5GGSHAjGI+E7mas7jpeods700/wfh1uFmXSPlGvr8gBx80csTMMXPmoUn/6Jqne0lIECWw/r0DoaendjULAA=="
+   }
   }
  ]
 }
