@@ -79,6 +79,14 @@
     "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.13\",\"at\":\"2026-12-30\",\"ch\":\"stable\",\"notes\":[\"標準エフェクト「歌詞タイミング」を足しました（エフェクト ＞ テキスト）。いま歌っている行をその場に出します\",\"歌詞の時間合わせで、1行の時間を変えると、後ろの行も同じだけ動くようにしました。「固定」の行があれば、その手前までです。Alt を押しながらドラッグすると、1行だけ動きます\",\"「歌詞から動く文字」の見た目に「見た目なし」を足し、初めの選択にしました。動きも背景も付けず、文字だけを歌の時間に置きます\",\"AIが勝手に書き出しを始めないようにしました。始める前に、書き出してよいかをたずねます（AIの設定 ＞ 動き方 で変えられます）\",\"AIの残りの量が、作業中もその場で動くようになりました。5時間・週などの枠に加えて、この作業で使った量、会話の長さ、今日の量も出ます\",\"個人設定プロファイルに、AIの進み具合と編集枠の入/切が入っていなかったのを直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"UlWJQBJ80HzgH8csiQVU7vSgEw5XNmF3fjYvOevpg634DMxdYEvw1tinVh6gxX1EfGEKxttQ7fNsakWOBMsYAw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.13.asar\",\"size\":28649636,\"sha\":\"f28232a3ecc3d5d1edd41d39b72298d5ea43c5d17b58a844b674304a748c0472\",\"z\":\"br\",\"zsize\":10590487,\"off\":12346230}]}",
     "s": "QE6iFztWGEHz2W7IchOnA3Z2bo21oNos+wJo8d53N/Fpkiq9ykqVSpum4WKHp4rj6bwqsc5sOycd/J5H5p/CAg=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.14.frxu",
+   "ref": "update-1.2.14",
+   "h": {
+    "m": "{\"fmt\":\"frxu\",\"v\":1,\"ver\":\"1.2.14\",\"at\":\"2026-12-30\",\"ch\":\"stable\",\"notes\":[\"AIの欄の上に、AIの残りが並ぶようになりました。設定を開かなくても、5時間の上限と戻るまでの時間が見えます\",\"AIの残りの表示で、5時間の上限を先頭に出すようにしました。モデル別の枠、追加利用の上限、APIキーの回数とトークンの上限も、AIの会社が知らせてくる物は全部出ます\",\"残りが分からないAIは、一覧に出さないようにしました\",\"年をまたぐ週の枠で、戻るまでの時間が出なかったのを直しました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"EC6aU2G4hEhYQubsyO68PKbmxb0Txvt22JvnQ5juBVpSkKY9QxzkNdaukiWTUmtoMw5PY6ppQi5LD2UfNatRBw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0},{\"k\":\"c\",\"name\":\"1.2.14.asar\",\"size\":28661610,\"sha\":\"8fd53d247c87d4e2aa0bb1d22614391aa0f1cf0a81a146630b2cb6192ba1b2ee\",\"z\":\"br\",\"zsize\":10588689,\"off\":12346230}]}",
+    "s": "maepQKC4WsMo00k1HVt1wUDrrhSOwd957iemsV/NdWWgolZmEo8rqFgLPVxnAs8kASumqJxr7P0uJfXw0CIwAw=="
+   }
   }
  ]
 }
