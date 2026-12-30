@@ -1,16 +1,16 @@
 {
  "list": [
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.15\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8472576,\"sha\":\"669d71797b7f87083edc6bddc9fccbb5a5f257d27e259975c0c63b5a07da4d9c\"}",
-   "s": "RhSZeeEnDkz/3LlPFDo5cTtENDreOWZ63xn00IyRRguDtS4yc8iSAJ5GpUo3r/8ux0h1XQX9GLVxA3SFEIj+DA=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.16\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8472576,\"sha\":\"0310dade0469b8a0409757de1907722959933e4131b434b26021f9d0bf81e98d\"}",
+   "s": "mNVpCxFwLKM26NhAI5nAsGDfkPGcfXEOcI4538MqSlIuQqUfWFfXLRNd95jZbteVFtFLehJQ/7kVJUBGyL8VCQ=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.15\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8204448,\"sha\":\"756be1ae6feae5dc6b01235d365d22fcd8c064c1630c2cc196de56edd767a686\"}",
-   "s": "UKzvihMTcLchYBCu+RMAs2KN6vH8rnWc12bk7lGOmbYZ1AlVPKxRk8ETgQNsaghjXm0wm/1JtXR74BP1zbbUAg=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.16\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8204448,\"sha\":\"355d9458505aa5ae8ec5d988beb06d6353d67a8f760de3de02e7525a5ee5eaf7\"}",
+   "s": "L33jwu4VPUb/wVLOpQYQUYKapYvyDoUqj7FPVs0WtCSdAOH2ZdffEFCFAo1XVZ+iTbZTJzyiaUl0z7kz6xm7Cg=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.15\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"7592dc1423f848120440374bdb0008c76143676593c1592a84ac6186583e83d0\"}",
-   "s": "pq9shQ2tZtAo7+a4CldlX4plG6Ui9oQ1/xJWccDZ0NblOy6DUltlxLqwOCBZKitgbmQQSbXFsBp8E1K702zIAQ=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.16\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"ef3f202ce674418453f461228f768c51301dbe0fd014b058ede6132766db46e8\"}",
+   "s": "GUrvMc3+f5cToRzPnxXvDSyv2L7QBBBp7fVhqqnzZvmG+O7wwl74rWvkSsmJgwqQzR1DZZp18pqTYgJ5LQqMBg=="
   }
  ]
 }
