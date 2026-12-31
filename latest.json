@@ -39,6 +39,14 @@
     "m": "{\"fmt\":\"frxu2\",\"keys\":[{\"id\":\"ef5cf96c12133b80\",\"iv\":\"f5f044773c78a1b7ad170fa2\",\"tag\":\"005a2d55961a69ad522e45835f040510\",\"k\":\"450a1a284d4b2e30e2ce9e9998622ecdc99d96ff75dcc761b026122f1ffbf6f8\"}],\"v\":1,\"ver\":\"1.2.22\",\"at\":\"2026-12-31\",\"ch\":\"stable\",\"notes\":[\"曲の音声から歌詞を自動で聞き取って、歌詞の欄に入れられるようにしました（初めて使う時だけ、約985MBのAI部品を受け取ります）\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"vCrprsJGoylG00pn+TuVO4MiaXmHPXsjN2vtW6NW1uoI0osWPN3qbolq6rr6lUd3YCetBlive7plIvzzt8AaCw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0,\"iv\":\"f610012b90bd29aeea054cd6\",\"tag\":\"13746508f5429cd3996709f4fa13fdf5\"},{\"k\":\"c\",\"name\":\"1.2.22.asar\",\"size\":29255433,\"sha\":\"8fb85d90158420d92f741a617a900bf4ef00f1b033ec4edd3d3cc2dcb8e3b871\",\"z\":\"br\",\"zsize\":11020740,\"off\":12346230,\"iv\":\"da19dca8aa48c008dbe98266\",\"tag\":\"47297536e5d5ab7d9d4ebd344e3eb5f6\"}]}",
     "s": "n4w+1yLO09NtbJ+73s1b5uJyFnWH4pnHuC9J7XHeLsYLprrWI4xlmPp3Cgk7VrRacrd/LGT+JOvs1IJ23KFaAg=="
    }
+  },
+  {
+   "file": "FRAXIS_1.2.23.frxu",
+   "ref": "update-1.2.23",
+   "h": {
+    "m": "{\"fmt\":\"frxu2\",\"keys\":[{\"id\":\"ef5cf96c12133b80\",\"iv\":\"ce3fe2854a1ca9132d3959ff\",\"tag\":\"2c08e0d2cc9181b71332cf357c8ec39f\",\"k\":\"f58a6fe07095ed58a8355c919b538d21e811ab92f51f76fd9cd46d27bb2bcfcf\"}],\"v\":1,\"ver\":\"1.2.23\",\"at\":\"2026-12-31\",\"ch\":\"stable\",\"notes\":[\"「AIの変更を元に戻す」で、自分が後から直した所まで消える不具合を直しました\",\"AIの作業中に別の作品を開くと、その作品が書き換わることがあるのを直しました\",\"もらった作品の中のスクリプトを、許す前に見つけられないことがあるのを直しました\",\"「標準の形式」の長さや大きさの上限が、ほかの用途の書き出しにも掛かる不具合を直しました\",\"「歌詞から動く文字」で、歌詞のファイルを開けない、曲を替えても音が前のまま、などを直しました\",\"コンポを複製して字幕を置き直すと、元の字幕も変わる不具合を直しました\",\"人物の切り抜きで、同じ動画の別の場面や同じ名前の動画に、違う形が付く不具合を直しました\",\"別ウィンドウに出したパネルで、数値を変えられない不具合を直しました\",\"もらった3Dモデルが、作品の外の画像を読んだり、共同編集の相手に渡したりしないようにしました\",\"AIのスクリプトが、作品のフォルダーの外のファイルを読む前に、1回たずねるようにしました\"],\"el\":\"45.8.2\",\"ed\":\"dist\",\"sig\":\"B/T11JSsLxBb2teDryxnhGUol34Sd8K1zKzcwPO39vELPmOvW2I2vgscysoLGtdK4oIZC7THHkrlJGqQ5Yo8Aw==\",\"parts\":[{\"k\":\"m\",\"name\":\"0002.asar\",\"size\":17858952,\"sha\":\"d5abd1487a3ebc74a8c33e1c2911c5a909506a29c9be787dc1b5c37fa4d74ba1\",\"z\":\"br\",\"zsize\":12346230,\"off\":0,\"iv\":\"b1d8bec2c1940ac272285388\",\"tag\":\"5de95ed7feac670fa1416dbb88d1620f\"},{\"k\":\"c\",\"name\":\"1.2.23.asar\",\"size\":29285679,\"sha\":\"c336651b0884b89b553b1cc79cd2bc71dd6c2245f60b8b291ecce6c2ee0c5c12\",\"z\":\"br\",\"zsize\":11028536,\"off\":12346230,\"iv\":\"a4e52ff81a2b737647d38518\",\"tag\":\"3bdb12b6e4e6a4aff121c272157cdb99\"}]}",
+    "s": "qXlfNC/E/CjtvvzY4qefQ20YGTvK+m9t+B42a/02Z1aJU/kKtwOOVhScJ1F9yyoOOgm4Q6RYnib3U3zNHsp3BQ=="
+   }
   }
  ]
 }
