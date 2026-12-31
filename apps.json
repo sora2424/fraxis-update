@@ -1,16 +1,16 @@
 {
  "list": [
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.22\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8476160,\"sha\":\"d33fbaf9bf1f6d9c7b73024ebee65520d77eadd58949749dfcb9c68849790e40\"}",
-   "s": "hbDsP9a31P8mjO7RlJ3FPU9o41CqEnDzNnUlb006PtFxoYWXe5lw9mkhTBTfLeb5rwDgViB7CzTKdbuGVIY9Bg=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.23\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8483328,\"sha\":\"f78ad8a6e31148c1356cee937d3ee448bb6e455db01a46b8efcd0db64ff1b18e\"}",
+   "s": "Ufil6Ebf/niVCykGOUx+Pj1Qr1V11kMxZdXKHFZgSJQVEYZyYU5iaZSlSZHcqcDQnaZgmfl8/azBMDKY2BZPCg=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.22\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8216736,\"sha\":\"3187e15636fdd11e00a77c00bc5bb045016372152d8ed73775b70ca944b9d687\"}",
-   "s": "IDJD3REq0Q9uRD48xRoF/Upc291Q1qH0xcTJntfSz2gYUFgeCbbJdLjCmMOWn4XcEzkP8x9dFGNPBr3TZ8NzCQ=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.23\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8224928,\"sha\":\"764a960cc7156d07cddd948d55e50f77f17e04422194c970b65ffc7ca64fac48\"}",
+   "s": "eRXXheincBlQ4R9v1zjhXH9YUhsnJhMafbSN/FZ1tlIv2NUW1aPj7u1SpQxS82Bz0YEFL25uwpRZ1BQG4V7kAQ=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.22\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"001ae0720ed4f4314540997d379865d948e5ea3d42c7fc154fdcc8fc8dc55259\"}",
-   "s": "MbnDTIrjVr1sT+w+Tt0xhcMr7pNMsioY8JiXXemLM/OmxX7vRoDybj7CI55hMSKqCgmB0b9k5YElZ4CQR9cUDA=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.23\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"37ee6118bacb8c8fd9fa5a56fef621eca6b3b8340fc2de4beafcd4de2b44aa64\"}",
+   "s": "O0Y5wolx/pKaQu53DKNu1CCcTRGzSCRNGWj+w9kCbTDx9VH6hQr51rWrxDIO1fo0VAkecxX+A9NwNnUQ9iUpBw=="
   }
  ]
 }
