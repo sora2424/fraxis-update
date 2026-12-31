@@ -1,16 +1,16 @@
 {
  "list": [
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.21\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8476160,\"sha\":\"d54c5f078988bceed04852256c15f63fbd914fc8cc8fc0b866872bb4a2517534\"}",
-   "s": "q7GEhHCAOOGuVeKQLtvN/2hgzyMUpShlFJeVrtZnhoUbE5r2Ym++qd5WKbnjWeNe01PNqjIsQY3ORfqrr6sYCw=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.22\",\"os\":\"windows\",\"arch\":\"amd64\",\"file\":\"relay-windows-amd64.gz\",\"size\":8476160,\"sha\":\"d33fbaf9bf1f6d9c7b73024ebee65520d77eadd58949749dfcb9c68849790e40\"}",
+   "s": "hbDsP9a31P8mjO7RlJ3FPU9o41CqEnDzNnUlb006PtFxoYWXe5lw9mkhTBTfLeb5rwDgViB7CzTKdbuGVIY9Bg=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.21\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8216736,\"sha\":\"b184aa5c0549af3ab611e2ec1fb970e0cf871d09a0f8825277be31d2032ab252\"}",
-   "s": "eLCQjNQ1lftazAFofDr9LxOg79/bcueeIS8ojIwd7S4jfx8S84zCTQHFbBignXVnl6YL91kUYh2XKbIL2G/bAA=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.22\",\"os\":\"linux\",\"arch\":\"amd64\",\"file\":\"relay-linux-amd64.gz\",\"size\":8216736,\"sha\":\"3187e15636fdd11e00a77c00bc5bb045016372152d8ed73775b70ca944b9d687\"}",
+   "s": "IDJD3REq0Q9uRD48xRoF/Upc291Q1qH0xcTJntfSz2gYUFgeCbbJdLjCmMOWn4XcEzkP8x9dFGNPBr3TZ8NzCQ=="
   },
   {
-   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.21\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"61d447c8e593ab13d10985c058cdc1af4032e3fc1343baa394bcf8ddcaeab6f3\"}",
-   "s": "9asY00g1OdSvgt8aSVYC6haEzb/8ZDGM8lWPxiwf98AoLcWwVJuRIam/5FIAejkYsYqIX4NQUoiB8F85/ItMCQ=="
+   "m": "{\"fmt\":\"frxapp\",\"app\":\"relay\",\"ver\":\"1.2.22\",\"os\":\"linux\",\"arch\":\"arm64\",\"file\":\"relay-linux-arm64.gz\",\"size\":7667872,\"sha\":\"001ae0720ed4f4314540997d379865d948e5ea3d42c7fc154fdcc8fc8dc55259\"}",
+   "s": "MbnDTIrjVr1sT+w+Tt0xhcMr7pNMsioY8JiXXemLM/OmxX7vRoDybj7CI55hMSKqCgmB0b9k5YElZ4CQR9cUDA=="
   }
  ]
 }
